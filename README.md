@@ -1,6 +1,6 @@
 # ArtisanMarket: A Polyglot Persistence Backend
 
-## [Video Demonstration](https://www.youtube.com/watch?v=f2bTZrSecPM)
+## [Video Demonstration](https://youtu.be/tfQEr2KRySg)
 
 
 ArtisanMarket is a backend for an e-commerce platform specializing in handmade goods. It demonstrates a polyglot persistence architecture, combining relational, document, graph, and in-memory databases behind a single FastAPI service — each database chosen for what it does best, rather than forcing one engine to handle every access pattern.
